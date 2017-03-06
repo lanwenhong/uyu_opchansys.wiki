@@ -33,7 +33,15 @@
 方法：get
 1.url:/channel_op/v1/api/chan_user
 2.send:{chan_id: 123456}
-2.recv:{respcd:U_OK, 
+3.recv:{respcd:U_OK, channel_name: "渠道, legal_person: "张三", idnumber: "511xxxxxxxxx", ...}
+
+方法：post
+1.url: /channel_op/v1/api/chan_user
+2.send:{chan_id:123456, channel_name: "渠道, legal_person: "张三", idnumber: "511xxxxxxxxx", ...}
+3.recv:{respcd:U_OK}
+备注：具体渠道相关信息请参照DB设计字段。
+
+
 
 
 
